@@ -1,0 +1,16 @@
+{
+  "rounds": [
+    { "id": "easy_1", "difficulty": "easy", "active_rules": 1, "allow_silent": false },
+    { "id": "easy_2", "difficulty": "easy", "active_rules": 1, "allow_silent": false },
+    { "id": "easy_3", "difficulty": "easy", "active_rules": 1, "allow_silent": false },
+    { "id": "medium_1", "difficulty": "medium", "active_rules": 2, "allow_silent": false },
+    { "id": "medium_2", "difficulty": "medium", "active_rules": 2, "allow_silent": false },
+    { "id": "medium_3", "difficulty": "medium", "active_rules": 2, "allow_silent": false },
+    { "id": "hard_1", "difficulty": "hard", "active_rules": 3, "allow_silent": false },
+    { "id": "hard_2", "difficulty": "hard", "active_rules": 3, "allow_silent": false },
+    { "id": "hard_3", "difficulty": "hard", "active_rules": 3, "allow_silent": false },
+    { "id": "hardplus_1", "difficulty": "hard_plus", "active_rules": 3, "allow_silent": false },
+    { "id": "hardplus_2", "difficulty": "hard_plus", "active_rules": 3, "allow_silent": false },
+    { "id": "hardplus_3", "difficulty": "hard_plus", "active_rules": 3, "allow_silent": true }
+  ]
+}

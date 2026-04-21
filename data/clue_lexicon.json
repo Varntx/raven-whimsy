@@ -1,0 +1,21 @@
+{
+  "count": {
+    "1": ["I saw one snack-sized hero.", "Only one little goober showed up."],
+    "2": ["Two noodle legends strutted by.", "A pair of giggle sprites appeared."],
+    "3": ["Three goofballs marched in.", "Triple trouble just arrived."]
+  },
+  "line_style": {
+    "straight": ["They walked like rulers.", "Not a wobble in sight."],
+    "wavy": ["They looked wiggly-wobbly.", "That path was jello-tier curvy."]
+  },
+  "border": {
+    "none": ["No walls, just vibes.", "Open field chaos!"],
+    "square": ["Everything happened in a boxy house.", "Square fence. Very official."],
+    "circle": ["Round corral energy.", "They stayed inside a circle fort."]
+  },
+  "shape": {
+    "line": ["Stripe squad reporting in.", "Lines doing line business."],
+    "dot": ["Dot confetti everywhere.", "Boingy dots bounced around."],
+    "triangle": ["Pointy pals formed triangles.", "Sharp snack-chip geometry."]
+  }
+}

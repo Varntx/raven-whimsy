@@ -1,0 +1,11 @@
+{
+  "characters": [
+    { "id": "male_human", "label": "Mr. Mirth", "species": "human", "emoji": "🧔" },
+    { "id": "female_human", "label": "Ms. Giggle", "species": "human", "emoji": "👩" },
+    { "id": "bear", "label": "Bumble Bear", "species": "bear", "emoji": "🐻" },
+    { "id": "dog", "label": "Doodle Dog", "species": "dog", "emoji": "🐶" },
+    { "id": "cat", "label": "Captain Cat", "species": "cat", "emoji": "🐱" },
+    { "id": "horse", "label": "Hiccup Horse", "species": "horse", "emoji": "🐴" },
+    { "id": "capybara", "label": "Chill Capy", "species": "capybara", "emoji": "🦫" }
+  ]
+}
